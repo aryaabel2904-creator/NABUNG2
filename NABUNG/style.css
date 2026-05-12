@@ -1,0 +1,335 @@
+*{
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#dff9fb,#b8e6d3);
+    color:#1f2937;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+.container{
+    width:96%;
+    max-width:1500px;
+    margin:35px auto;
+    background:white;
+    padding:30px;
+    border-radius:24px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+h1{
+    color:#1b4332;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    font-size:18px;
+    color:#4b5563;
+}
+
+.dashboard{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin:35px 0;
+}
+
+.stat-card{
+    width:280px;
+    padding:22px;
+    border-radius:20px;
+    background:linear-gradient(135deg,#ffffff,#e9f5ee);
+    box-shadow:0 8px 22px rgba(0,0,0,0.12);
+    border:1px solid #d8f3dc;
+}
+
+.stat-card span{
+    font-size:36px;
+}
+
+.stat-card h3{
+    margin:10px 0 8px;
+    color:#1b4332;
+}
+
+.stat-card p{
+    margin:0;
+    font-size:23px;
+    font-weight:bold;
+    color:#2d6a4f;
+}
+
+.gambar-section{
+    margin:40px 0;
+}
+
+.foto-kursi{
+    width:500px;
+    max-width:95%;
+    border-radius:28px;
+    box-shadow:0 14px 35px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.foto-kursi:hover{
+    transform:scale(1.02);
+}
+
+.buy-box{
+    margin-top:25px;
+}
+
+.buy-box h2{
+    font-size:32px;
+    color:#1b4332;
+    margin-bottom:5px;
+}
+
+.varian{
+    color:#6b7280;
+    margin-bottom:10px;
+}
+
+.harga-coret{
+    text-decoration:line-through;
+    color:#9ca3af;
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+.harga-kursi{
+    font-size:42px;
+    font-weight:bold;
+    color:#2d6a4f;
+    margin:5px 0;
+}
+
+.diskon-badge{
+    display:inline-block;
+    background:#ef4444;
+    color:white;
+    padding:8px 18px;
+    border-radius:999px;
+    font-size:14px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.buy-button{
+    display:inline-block;
+    padding:16px 34px;
+    background:linear-gradient(135deg,#ee4d2d,#ff7337);
+    color:white;
+    text-decoration:none;
+    border-radius:16px;
+    font-weight:bold;
+    font-size:18px;
+    transition:0.3s;
+    box-shadow:0 10px 24px rgba(238,77,45,0.35);
+}
+
+.buy-button:hover{
+    transform:translateY(-3px);
+}
+
+.progress-section{
+    max-width:700px;
+    margin:35px auto;
+    padding:25px;
+    border-radius:22px;
+    background:#f8fafc;
+    box-shadow:inset 0 0 0 1px #e5e7eb;
+}
+
+.progress-section h2{
+    color:#1b4332;
+}
+
+.progress-bar{
+    width:100%;
+    height:30px;
+    background:#d8f3dc;
+    border-radius:30px;
+    overflow:hidden;
+    margin:15px 0;
+}
+
+#progressFill{
+    width:0%;
+    height:100%;
+    background:linear-gradient(90deg,#2d6a4f,#52b788);
+    border-radius:30px;
+    transition:0.5s;
+}
+
+#persenProgress{
+    font-size:18px;
+    font-weight:bold;
+    color:#1b4332;
+}
+
+.table-wrapper{
+    width:100%;
+    overflow-x:auto;
+    border-radius:18px;
+}
+
+table{
+    width:100%;
+    min-width:1200px;
+    border-collapse:collapse;
+    margin-top:35px;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 22px rgba(0,0,0,0.08);
+}
+
+th{
+    background:#2d6a4f;
+    color:white;
+    padding:15px 10px;
+    font-size:13px;
+    text-transform:uppercase;
+}
+
+td{
+    padding:14px 10px;
+    border-bottom:1px solid #e5e7eb;
+    font-size:14px;
+}
+
+tr:nth-child(even){
+    background:#f8fafc;
+}
+
+tr:hover{
+    background:#e9f5ee;
+}
+
+.check{
+    width:22px;
+    height:22px;
+    cursor:pointer;
+    accent-color:#2d6a4f;
+}
+
+.calendar-btn{
+    display:inline-block;
+    padding:8px 12px;
+    background:#4285f4;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-size:13px;
+    font-weight:bold;
+    transition:0.2s;
+}
+
+.calendar-btn:hover{
+    background:#1a73e8;
+    transform:scale(1.05);
+}
+
+@media screen and (max-width:1200px){
+    .dashboard{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .stat-card{
+        width:100%;
+        max-width:500px;
+    }
+
+    .foto-kursi{
+        width:100%;
+        max-width:500px;
+    }
+
+    .progress-section{
+        width:100%;
+    }
+}
+
+@media screen and (max-width:768px){
+    .container{
+        width:98%;
+        padding:15px;
+        border-radius:18px;
+    }
+
+    h1{
+        font-size:28px;
+        line-height:1.3;
+    }
+
+    .subtitle{
+        font-size:15px;
+    }
+
+    .harga-kursi{
+        font-size:30px;
+    }
+
+    .buy-button{
+        width:100%;
+        max-width:320px;
+    }
+
+    th{
+        font-size:12px;
+        padding:12px 8px;
+    }
+
+    td{
+        font-size:12px;
+        padding:10px 8px;
+    }
+
+    .calendar-btn{
+        font-size:11px;
+        padding:7px 10px;
+    }
+
+    .check{
+        width:20px;
+        height:20px;
+    }
+}
+
+@media screen and (max-width:480px){
+    h1{
+        font-size:24px;
+    }
+
+    .stat-card p{
+        font-size:20px;
+    }
+
+    .harga-kursi{
+        font-size:26px;
+    }
+
+    .progress-section h2{
+        font-size:20px;
+    }
+
+    #persenProgress{
+        font-size:15px;
+    }
+}

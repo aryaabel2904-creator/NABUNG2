@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Menabung Arya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Jadwal Menabung Arya</h1>
+    <p class="subtitle">Target menabung untuk membeli kursi gaming impian.</p>
+
+    <div class="dashboard">
+        <div class="stat-card">
+            <span>🎯</span>
+            <h3>Harga Target</h3>
+            <p>Rp3,750,000</p>
+        </div>
+
+        <div class="stat-card">
+            <span>💰</span>
+            <h3>Terkumpul</h3>
+            <p id="totalTerkumpul">Rp0</p>
+        </div>
+
+        <div class="stat-card">
+            <span>⏳</span>
+            <h3>Sisa Target</h3>
+            <p id="sisaTarget">Rp3,750,000</p>
+        </div>
+    </div>
+
+    <div class="gambar-section">
+        <img src="kursi.webp" alt="TTRacing Surge X Dawn" class="foto-kursi">
+
+        <div class="buy-box">
+            <h2>TTRacing Surge X</h2>
+            <p class="varian">Varian Dawn</p>
+            <p class="harga-coret">Rp3.910.000</p>
+            <p class="harga-kursi">Rp3.750.000</p>
+            <p class="diskon-badge">DISKON</p>
+
+            <a href="https://shopee.co.id/TTRacing-Surge-X-Gaming-Chair-Kursi-Gaming-(Garansi-2-Tahun)-i.437285338.42060617994?xptdk=3c1d1cb8-9156-44ba-a492-f0431d2f56a2"
+               target="_blank"
+               class="buy-button">
+               Beli di Shopee
+            </a>
+        </div>
+    </div>
+
+    <div class="progress-section">
+        <h2>Progress Menabung</h2>
+
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+
+        <small id="persenProgress">0%</small>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <tr>
+                <th>Checklist Sem 2</th>
+                <th>Tanggal Sem 2</th>
+                <th>Pintu Sem 2</th>
+                <th>Bibit Sem 2</th>
+                <th>Google Calendar</th>
+
+                <th>Checklist Sem 3</th>
+                <th>Tanggal Sem 3</th>
+                <th>Pintu Sem 3</th>
+                <th>Bibit Sem 3</th>
+                <th>Google Calendar</th>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" class="check" data-amount="300000" checked></td>
+                <td>4 Mei 2026</td>
+                <td>Rp200,000</td>
+                <td>Rp100,000</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260504T010000Z/20260504T020000Z&details=Menabung+Rp300.000+untuk+target+kursi+gaming">Calendar</a></td>
+
+                <td><input type="checkbox" class="check" data-amount="199648" checked></td>
+                <td>24 Agustus 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260824T010000Z/20260824T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" class="check" data-amount="379967" checked></td>
+                <td>8 Mei 2026</td>
+                <td>Rp266,540</td>
+                <td>Rp113,427</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260508T010000Z/20260508T020000Z&details=Menabung+Rp379.967+untuk+target+kursi+gaming">Calendar</a></td>
+
+                <td></td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" class="check" data-amount="199648" checked></td>
+                <td>11 Mei 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260511T010000Z/20260511T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+
+                <td><input type="checkbox" class="check" data-amount="199648" checked></td>
+                <td>31 Agustus 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260831T010000Z/20260831T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" class="check" data-amount="49648"></td>
+                <td>-</td>
+                <td>-</td>
+                <td>Rp49,648</td>
+                <td>-</td>
+
+                <td></td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>18 Mei 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260518T010000Z/20260518T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>7 September 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260907T010000Z/20260907T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>25 Mei 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260525T010000Z/20260525T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>14 September 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260914T010000Z/20260914T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>2 Juni 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260602T010000Z/20260602T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>21 September 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260921T010000Z/20260921T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>8 Juni 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260608T010000Z/20260608T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>28 September 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260928T010000Z/20260928T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>15 Juni 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260615T010000Z/20260615T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>5 Oktober 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20261005T010000Z/20261005T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>22 Juni 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20260622T010000Z/20260622T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+
+                <td><input type="checkbox" class="check" data-amount="199648"></td>
+                <td>12 Oktober 2026</td>
+                <td>Rp150,000</td>
+                <td>Rp49,648</td>
+                <td><a class="calendar-btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Menabung+Kursi+Gaming&dates=20261012T010000Z/20261012T020000Z&details=Menabung+Rp199.648+untuk+target+kursi+gaming">Calendar</a></td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
